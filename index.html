@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- daisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="flex flex-col justify-center items-center h-screen bg-slate-600 text-white gap-4 text-[40px] font-bold ">
+        <div class="">
+            <input type="text" id="input-field">
+        </div>
+        <div class="flex gap-7">
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">9</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">8</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">7</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">/</p>
+        </div>
+        <div class="flex gap-7">
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">6</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">5</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">4</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">*</p>
+        </div>
+        <div class="flex gap-7">
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">3</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">2</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">1</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">-</p>
+        </div>
+        <div class="flex gap-7">
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">0</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">D</p>
+            <p class="bg-green-800 rounded-xl px-8 py-1 hover:bg-sky-700 c" id="equal">=</p>
+            <p class="bg-gray-800 rounded-xl px-8 py-1 hover:bg-sky-700 c">+</p>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

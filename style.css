@@ -1,0 +1,11 @@
+/* #container{
+    display: grid;
+    grid-template-columns: (4 1fr);
+} */
+
+#input-field{
+    text-align: right;
+    width: 451px;
+    padding-right: 30px;
+    border-radius: 20px;
+}
